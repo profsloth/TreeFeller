@@ -7,6 +7,10 @@ public final class TreeFeller extends JavaPlugin {
     @Override
     public void onEnable() {
         // Plugin startup logic
+
+        //register events
+        getServer().getPluginManager().registerEvents(new Chop(), this);
+
     }
 
     @Override
