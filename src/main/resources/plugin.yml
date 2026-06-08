@@ -1,0 +1,9 @@
+name: TreeFeller
+description: $description
+version: '${version}'
+
+main: com.brandon.treeFeller.TreeFeller
+api-version: '26.1.2'
+load: POSTWORLD
+
+authors: [ Brandon ]
